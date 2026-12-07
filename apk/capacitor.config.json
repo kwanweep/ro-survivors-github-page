@@ -1,0 +1,7 @@
+{
+  "appId": "com.rosurvivors.offline",
+  "appName": "RO Survivors",
+  "webDir": "../ro-survivors-frontend-2026-12-02",
+  "androidScheme": "https",
+  "backgroundColor": "#8fa8de"
+}
